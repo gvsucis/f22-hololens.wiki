@@ -18,11 +18,13 @@ Table of Contents
 Overview….……………………………………………………………………..…2
 Languages……………..……………………………………………………………2
 Libraries, SDKs, and APIs……………………………………..…………………..2
-Code Repository Organization………………...……………….…………………..3 
-System Organization…………………………………………...…………………...4 
-Requirements…………………………………..……………………………….…..6 Mockups……………………………...………………….………………………....8 
-Work Policies…………………………..…….………..……………………..…....10 Testing…………………………………..….…………..………………………….10 
-Deliverance and Milestones………………...…………….……………………….11 
+Code Repository Organization………………………………….…………………..3 
+System Organization…………………………………………………………………4 
+Requirements…………………………………..……………………………….…..6 
+Mockups………………………………………………….………………………….8 
+Work Policies…………………………..…….………..……………………..…….10 
+Testing…………………………………..….…………..………………………….10 
+Deliverance and Milestones……………………………….……………………….11 
 
 
 
@@ -56,12 +58,16 @@ C# will be the scripting language used in the program Unity. The C# scripts will
 
 ### Libraries, SDKs, and APIs: 
 [Unity](https://unity.com/)
+
 We will be using Unity as the main platform for our project. Unity is a great software when it comes to working with 3D models, as well as augmented reality.
 [Unity Assets Store](https://assetstore.unity.com/)
+
 Models and UI elements that we do not create will be retrieved from the Unity Asset store, which contains free products that others have created.
 [Visual Studio Code](https://code.visualstudio.com/)  
+
 VSCode will be used to alter the C# scripts we are working with. It will also be used as a debugging tool.
 [Blender](https://www.blender.org/)
+
 We will be using Blender to create the anatomical 3D models, which will be imported into our Unity project and displayed in the Hololens.
 
 
@@ -88,6 +94,7 @@ To stay organized and avoid stepping on any toes, our group will be using the bu
 
 
 ## Zenhub Dashboard
+
 
 ### System Organization
 All of the functionality of our project will be run through Unity’s augmented reality environment and displayed through the eyes of the Hololens. Due to this, users will be interacting with the user interface that was previously created through Unity. Since our application will be locally contained and private on our own computers, we do not have to worry about login information. To access our application on the Hololens, a user would wear the headset and launch the application through the built-in Hololens menu. After the application has launched, the user will be greeted with the UI designed by us. This UI allows the user to change various settings and anatomy layers, serving as the main point of interaction.
