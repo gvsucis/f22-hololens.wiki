@@ -10,9 +10,6 @@ https://docs.google.com/document/d/1ie8o4Q932as1vTN652i6gw29XFb14GXq/edit?usp=sh
 # Sprint Report 1:
 https://docs.google.com/document/d/1vjl88DaTAzPU6xp6msViXyUemGyvyjEJ3vdhIDS8LCw/edit?usp=sharing
 
-# Sprint Report 2:
-https://docs.google.com/document/d/1qqgS5OR2Sz-ZRusPafJeYScK50hk5QrTaMY3XieL8LE/edit?usp=sharing
-
 # Sprint 2 Presentation:
 https://docs.google.com/presentation/d/18q_fP22GFbmMugyjrpn5aj3BZL64MIWVeR4xX0LEReY/edit?usp=sharing
 
