@@ -7,6 +7,9 @@ https://docs.google.com/presentation/d/1J4aSv_lL-5xxN4fW8JjfQV2k_8s3T0XWYdQ4NXm6
 # Title and Abstract:
 https://docs.google.com/document/d/1ie8o4Q932as1vTN652i6gw29XFb14GXq/edit?usp=sharing&ouid=110432105523078807731&rtpof=true&sd=true
 
+# Lightning Talk Slides:
+https://docs.google.com/presentation/d/1QFRmxfBw-IvHa4Qbzvyepj54yT5srKGfFb-Aqxfm1qw/edit?usp=sharing
+
 # Sprint Report 1:
 https://docs.google.com/document/d/1vjl88DaTAzPU6xp6msViXyUemGyvyjEJ3vdhIDS8LCw/edit?usp=sharing
 
